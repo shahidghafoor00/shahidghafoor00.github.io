@@ -41,6 +41,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: site.url,
   },
+  verification: {
+    google: "EU65zozmeQ8I_d8h8BX8K3ksmVwfnLQoHRXqvojN_AI",
+  },
 };
 
 export default function RootLayout({
