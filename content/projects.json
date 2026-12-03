@@ -1,5 +1,143 @@
 [
   {
+    "slug": "ubuntu-terminal-theme",
+    "title": "Ubuntu Terminal Theme",
+    "category": "open-source",
+    "gradient": "ubuntu",
+    "description": "A faithful port of the classic Ubuntu terminal color scheme for macOS Terminal, with a live GitHub Pages showcase.",
+    "longDescription": "Ported the iconic Ubuntu terminal palette — deep aubergine background (#300A24) with the Tango colors — into a one-click macOS Terminal profile. Published the theme as an open-source repo with a live landing page that previews the colors, documents installation, and provides a direct download of the .terminal file.",
+    "technologies": ["Terminal", "HTML", "CSS", "JavaScript", "SVG"],
+    "features": [
+      "Authentic Ubuntu Tango color palette",
+      "One-click install for macOS Terminal",
+      "Live GitHub Pages preview and download",
+      "Responsive landing page with full palette reference"
+    ],
+    "liveUrl": "https://shahidghafoor00.github.io/ubuntu-terminal-theme/",
+    "githubUrl": "https://github.com/shahidghafoor00/ubuntu-terminal-theme",
+    "featured": true
+  },
+  {
+    "slug": "swiftboard",
+    "title": "SwiftBoard",
+    "category": "mobile",
+    "gradient": "blue-cyan",
+    "description": "A collaborative real-time whiteboard app built with SwiftUI and xconn-swift.",
+    "longDescription": "A native iOS collaborative whiteboard built with SwiftUI, using the xconn-swift WAMP client for real-time shared canvas updates between devices.",
+    "technologies": ["Swift", "SwiftUI", "WAMP", "xconn-swift"],
+    "features": [
+      "Real-time collaborative whiteboard",
+      "WAMP messaging for live updates",
+      "Native SwiftUI interface"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/SwiftBoard",
+    "featured": true
+  },
+  {
+    "slug": "deskconn",
+    "title": "DeskConn",
+    "category": "backend",
+    "gradient": "emerald-teal",
+    "description": "A split operating system where applications run anywhere and their interface follows you to any device.",
+    "longDescription": "DeskConn is a split operating system concept: applications run on a backend while their interface follows the user across devices. The core is written in Go, with native desktop apps in Rust (GPUI) and a Dart/Flutter mobile client.",
+    "technologies": ["Go", "Rust", "Flutter", "WAMP"],
+    "features": [
+      "Interface decoupled from compute",
+      "Native desktop clients for Linux, macOS and Windows",
+      "Mobile client with follow-me interface",
+      "Real-time transport over WAMP"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/deskconn",
+    "featured": true
+  },
+  {
+    "slug": "github-followers",
+    "title": "GitHub Followers",
+    "category": "mobile",
+    "gradient": "violet-fuchsia",
+    "description": "An iOS app to browse GitHub followers and following lists.",
+    "longDescription": "An iOS app that lets you search any GitHub user and browse their followers and following lists, with profile details and the ability to favorite users.",
+    "technologies": ["Swift", "UIKit", "REST API"],
+    "features": [
+      "Search any GitHub user",
+      "Browse followers and following",
+      "Favorite users",
+      "Programmatic UIKit layout"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/github-followers",
+    "featured": false
+  },
+  {
+    "slug": "threads-app",
+    "title": "Threads Clone",
+    "category": "mobile",
+    "gradient": "pink-rose",
+    "description": "A Threads-like social app UI built with SwiftUI.",
+    "longDescription": "A Threads-like app built with SwiftUI that reproduces the core feed and posting experience.",
+    "technologies": ["Swift", "SwiftUI"],
+    "features": [
+      "Threads-style feed",
+      "Post creation UI",
+      "Reusable SwiftUI components"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/threads_app",
+    "featured": false
+  },
+  {
+    "slug": "ftp-photo-sync",
+    "title": "FTP PhotoSync",
+    "category": "mobile",
+    "gradient": "amber-orange",
+    "description": "Android app that syncs photos to an FTP server.",
+    "longDescription": "An Android app that uploads device photos to a configured FTP server for backup.",
+    "technologies": ["Java", "Android", "FTP"],
+    "features": [
+      "Automatic photo upload",
+      "Configurable FTP server",
+      "Background sync"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/android_ftp_photo_sync",
+    "featured": false
+  },
+  {
+    "slug": "qr-generator",
+    "title": "QR Generator",
+    "category": "web",
+    "gradient": "indigo-blue",
+    "description": "A lightweight web tool for generating QR codes.",
+    "longDescription": "A simple web app that generates QR codes from text or URLs.",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "features": [
+      "Generate QR codes from text or URLs",
+      "Downloadable QR image"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/qr-generator",
+    "featured": false
+  },
+  {
+    "slug": "messenger",
+    "title": "Messenger",
+    "category": "mobile",
+    "gradient": "sky-emerald",
+    "description": "A Firebase-based chat application.",
+    "longDescription": "A real-time chat application built with Firebase for messaging and authentication.",
+    "technologies": ["Swift", "Firebase"],
+    "features": [
+      "Real-time messaging",
+      "Firebase authentication",
+      "Chat interface"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/shahidghafoor00/Messenger",
+    "featured": false
+  },
+  {
     "slug": "food-delivery-platform",
     "title": "Food Delivery Platform",
     "category": "mobile",

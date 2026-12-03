@@ -7,6 +7,7 @@ export const GRADIENTS: Record<string, string> = {
   "emerald-teal": "from-emerald-500 to-teal-500",
   "pink-rose": "from-pink-500 to-rose-500",
   "indigo-blue": "from-indigo-500 to-blue-500",
+  "ubuntu": "from-[#E95420] to-[#300A24]",
 };
 
 export function getGradient(key: string): string {
