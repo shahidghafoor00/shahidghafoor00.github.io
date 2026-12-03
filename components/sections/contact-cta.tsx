@@ -1,4 +1,5 @@
-import { Calendar, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { WhatsAppIcon } from "@/components/icons";
 import { site } from "@/lib/content";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
@@ -19,8 +20,8 @@ export function ContactCta() {
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <Button href={site.bookCallUrl} size="lg">
-              <Calendar className="h-4 w-4" aria-hidden />
-              Book a Call
+              <WhatsAppIcon className="h-4 w-4" />
+              Chat on WhatsApp
             </Button>
             <Button href={`mailto:${site.email}`} variant="secondary" size="lg">
               <Mail className="h-4 w-4" aria-hidden />

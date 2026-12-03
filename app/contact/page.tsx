@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Calendar, Mail, Phone } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { site } from "@/lib/content";
 import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from "@/components/icons";
 import { PageHeader } from "@/components/ui/page-header";
@@ -44,8 +44,8 @@ export default function ContactPage() {
               </h2>
               <div className="mt-4 flex flex-col gap-3">
                 <Button href={site.bookCallUrl} className="w-full">
-                  <Calendar className="h-4 w-4" aria-hidden />
-                  Book a Call
+                  <WhatsAppIcon className="h-4 w-4" />
+                  Chat on WhatsApp
                 </Button>
                 <Button href={`mailto:${site.email}`} variant="secondary" className="w-full">
                   <Mail className="h-4 w-4" aria-hidden />
